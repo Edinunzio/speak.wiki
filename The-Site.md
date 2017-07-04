@@ -1,4 +1,6 @@
-# What users see
+### Sample About Us Page
+![about us](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/about_us_page.png)
+
 ### Sample Blog Landing Page
 ![sample home page](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/sample_blog_landing.png)
 

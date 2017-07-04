@@ -1,0 +1,9 @@
+# What users see
+### Sample Blog Landing Page
+![sample home page](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/sample_blog_landing.png)
+
+### How Sample Blog Renders
+![sample blog](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/sample_blog.png)
+
+### Authors page on site
+![authors](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/authors_list.png)

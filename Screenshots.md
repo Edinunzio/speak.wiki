@@ -4,6 +4,9 @@
 ## List of all users (writers, admin, etc)
 ![user list](https://github.com/Edinunzio/images/blob/master/speak_screenshots/user_list.png)
 
+## Authors page on site
+![authors](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/authors_list.png)
+
 ## Add/Edit Individual User
 ![individual user](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/user_edit_page.png)
 

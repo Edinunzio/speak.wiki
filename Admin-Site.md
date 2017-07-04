@@ -1,4 +1,3 @@
-# Admin section
 This is where approved users will login. Once they sign in, they'll be taken to the main landing page for the entire project. From here, privileged users will be able to do certain actions like:
   * Creating/Updating/Deleting a user
   * Creating/Updating/Deleting user groups
@@ -34,14 +33,3 @@ This is what one would see after clicking on `Blogs` from the admin landing page
 This is where one would go after having clicked on an individual blog record. This is a work in progress and will definitely be updated. But for informational purposes, this is where one would go to create/edit/un-publish/publish a blog.
 
 ![new blog](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/update_or_add_new_blog.png)
-
-# What users see
-### Sample Blog Landing Page
-![sample home page](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/sample_blog_landing.png)
-
-### How Sample Blog Renders
-![sample blog](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/sample_blog.png)
-
-### Authors page on site
-![authors](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/authors_list.png)
-

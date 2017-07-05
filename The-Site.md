@@ -1,3 +1,5 @@
+This is just a collection of screenshots of various pages. I did the bare minimum of styles, more for proof of concept. I intend to make styles customizable, but not yet sure how flexible I want this to be.
+
 ### Sample About Us Page
 ![about us](https://raw.githubusercontent.com/Edinunzio/images/master/speak_screenshots/about_us_page.png)
 
